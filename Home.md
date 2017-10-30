@@ -1,3 +1,6 @@
-Welcome to the Chips-Bits wiki!
+## Welcome to the Chips-Bits wiki!
+***
+### Documents
 
-you can enter the documents here:
+#### [Team page](https://github.com/arik-le/Chips-Bits/wiki/Team-Page)
+***
