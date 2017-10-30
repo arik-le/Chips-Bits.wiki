@@ -2,5 +2,5 @@
 
 ### Documents
 
-#### [Team page](https://github.com/arik-le/Chips-Bits/wiki/Team-Page)
+      #### [Team page](https://github.com/arik-le/Chips-Bits/wiki/Team-Page)
 ***
