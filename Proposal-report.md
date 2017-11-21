@@ -1,1 +1,1 @@
-s
+You can see the final report from the Proposal Iteration in this [PDF](https://github.com/arik-le/Chips-Bits/blob/master/Docs/proposal%20stage%20report.pdf)
