@@ -1,0 +1,1 @@
+You can see the Document and download [here](https://github.com/arik-le/Chips-Bits/blob/master/Docs/Data%20collecting%20and%20processing.docx)
