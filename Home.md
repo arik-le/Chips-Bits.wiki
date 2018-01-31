@@ -8,4 +8,7 @@
 
 ### Protocol Stages
 * [Data Collecting](https://github.com/arik-le/Chips-Bits/wiki/Data-Collecting-Stage---Document)
+
+### Protocol Pseodo-Code
+* [Protocol P-Code](https://github.com/arik-le/Chips-Bits/wiki/The-Algorithem)
 ***
