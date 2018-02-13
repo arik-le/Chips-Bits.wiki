@@ -4,7 +4,7 @@
 
 #### Arik Levy - [arik-le](https://github.com/arik-le)
 
-arik is an organize person, fast learner ,highly motivated , the person who thinks about the "big picture" ,a team player with a can do atitude,has a great knowladge in many programming languages.
+arik is an organize person, fast learner ,highly motivated , the person who thinks about the "big picture" ,a team player with a can do atitude,has a great knowladge and skills in many programming languages.
 
 
 #### Gai Maimoni - [gaiMaimoni](https://github.com/gaiMaimoni)
