@@ -1,0 +1,1 @@
+you can see and download the document [HERE](https://github.com/arik-le/Chips-Bits/blob/master/Docs/Alfa%20progress%20Report.pdf)
