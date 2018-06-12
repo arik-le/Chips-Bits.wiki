@@ -6,9 +6,10 @@
 * [Proposal report](https://github.com/arik-le/Chips-Bits/wiki/Proposal-report)
 * [Use Cases](https://github.com/arik-le/Chips-Bits/wiki/Use-Cases)
 * [Alfa report](https://github.com/arik-le/Chips-Bits/wiki/Alfa-Stage-Report)
+* [Beta report](https://github.com/arik-le/Chips-Bits/wiki/Beta-Report)
 
 ### Protocol Stages
-* [Data Collecting](https://github.com/arik-le/Chips-Bits/wiki/Data-Collecting-Stage---Document)
+* [Data Collecting and Processing](https://github.com/arik-le/Chips-Bits/wiki/Data-Collecting-Stage---Document)
 
 ### Protocol Pseodo-Code
 * [Protocol P-Code](https://github.com/arik-le/Chips-Bits/wiki/The-Algorithem)
