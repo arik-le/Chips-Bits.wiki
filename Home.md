@@ -7,6 +7,7 @@
 * [Use Cases](https://github.com/arik-le/Chips-Bits/wiki/Use-Cases)
 * [Alfa report](https://github.com/arik-le/Chips-Bits/wiki/Alfa-Stage-Report)
 * [Beta report](https://github.com/arik-le/Chips-Bits/wiki/Beta-Report)
+* [Final report](https://github.com/arik-le/Chips-Bits/wiki/Final-Report)
 
 ### Protocol Stages
 * [Data Collecting and Processing](https://github.com/arik-le/Chips-Bits/wiki/Data-Collecting-Stage---Document)
