@@ -16,5 +16,5 @@
 * [Protocol P-Code](https://github.com/arik-le/Chips-Bits/wiki/The-Algorithem)
 
 ### Project movie
-[Final Movie](https://github.com/arik-le/Chips-Bits/wiki/Final-Movie)
+* [Final Movie](https://github.com/arik-le/Chips-Bits/wiki/Final-Movie)
 ***
