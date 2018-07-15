@@ -1,1 +1,1 @@
-you can see and download our algorithem pseodo-code [HERE](https://github.com/arik-le/Chips-Bits/blob/master/Docs/The%20Algorithem.pdf)
+you can see and download our algorithem pseudo-code [HERE](https://github.com/arik-le/Chips-Bits/blob/master/Docs/The%20Algorithem.pdf)
